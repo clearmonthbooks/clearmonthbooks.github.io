@@ -1,0 +1,13 @@
+[
+  {
+    "id": "starter-vat-reconciliation",
+    "title": "Reconciling Monthly VAT Control Accounts for UAE & KSA SMEs",
+    "category": "VAT & Tax",
+    "readTime": "4 min read",
+    "status": "Published",
+    "date": "December 2026",
+    "summary": "A practical month-end workflow for matching output and input VAT ledgers in Xero, QuickBooks Online, or Zoho Books before filing returns.",
+    "tags": ["UAE VAT", "KSA VAT", "Reconciliation"],
+    "content": "<p>Accurate VAT filing starts well before the return deadline. When bookkeeping runs across daily sales invoices, supplier bills, credit notes, and multi-currency entries, small coding mismatches can quietly distort your VAT payable or recoverable position.</p>\n<h3>1. Lock the Period &amp; Review Tax Codes</h3>\n<p>Verify that standard-rated, zero-rated, exempt, and out-of-scope transactions carry the right tax treatment, especially on adjustments, advances, and supplier credit notes.</p>\n<h3>2. Tie Ledger Balances to Return Boxes</h3>\n<ul>\n<li>Compare cumulative Output VAT and Input VAT ledger movements against draft return figures.</li>\n<li>Investigate unapproved bills, draft invoices, or late-posted supplier receipts dated in the prior period.</li>\n<li>Confirm bank reconciliations are complete so cash/settlement timing differences are understood.</li>\n</ul>\n<blockquote>Clean reconciliations before submission reduce last-minute filing stress and keep audit trails organized.</blockquote>"
+  }
+]
